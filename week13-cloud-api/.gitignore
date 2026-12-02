@@ -1,0 +1,14 @@
+<<<<<<< HEAD
+@"
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+"@ | Set-Content .gitignore
+=======
+students.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+>>>>>>> origin/main
