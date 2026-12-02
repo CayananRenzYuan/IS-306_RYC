@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: week15-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: week15-demo
+  template:
+    metadata:
+      labels:
+        app: week15-demo
+    spec:
+      containers:
+        - name: web
+          image: week15-demo:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "32Mi"
+            limits:
+              cpu: "250m"
+              memory: "64Mi"

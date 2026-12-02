@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: week15-demo
+spec:
+  selector:
+    app: week15-demo
+  ports:
+    - port: 8000
+      targetPort: 8000
+  type: ClusterIP
