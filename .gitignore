@@ -1,5 +1,15 @@
-students.db
-__pycache__/
-*.pyc
+﻿# Python virtual environments
 .venv/
 venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+
+# Local database
+students.db
+
+# Environment variables and secrets
+.env
